@@ -1,0 +1,10 @@
+"# Table 7. Training-free open-vocabulary change detection (F1 / IoU of the change class, %), as reported, not re-run. Compiled in [105] except the SegEarth-OV3-CD row, from [49]. For SECOND, both scores are class-averaged."
+Method,LEVIR-CD,WHU-CD,DSIFN,SECOND
+AnyChange [108],32.68 / 19.53,23.91 / 13.58,39.89 / 24.91,n/r
+DynamicEarth I-M-C [65],61.70 / 44.61,81.29 / 68.48,26.42 / 15.22,22.17 / 13.72
+DynamicEarth M-C-I [65],53.38 / 36.40,65.59 / 48.80,53.86 / 36.85,37.38 / 23.48
+OpenDPR [67],61.90 / 44.80,70.40 / 54.30,n/r,43.65 / 28.55
+AdaptOVCD [68],68.00 / 51.52,76.53 / 61.99,58.04 / 40.88,42.24 / 27.58
+OmniOVCD [66],80.40 / 67.20,79.90 / 66.50,n/r,41.83 / 27.05
+SegEarth-OV3-CD [49],85.3 / 74.3,88.0 / 78.6,n/r,n/r
+ReA-OVCD [105],84.52 / 73.19,90.31 / 82.33,67.79 / 51.27,47.19 / 32.02

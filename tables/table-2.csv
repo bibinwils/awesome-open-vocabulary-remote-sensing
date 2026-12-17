@@ -1,0 +1,8 @@
+"# Table 2. Zero-shot top-1 scene classification accuracy (%), as reported in [24], not re-run."
+Backbone,Model,AID,EuroSAT,fMoW,Million-AID,PatternNet,RESISC45,RSI-CB256,Mean
+ViT-B/32,CLIP [1],69.55,32.11,17.62,57.27,64.09,65.71,41.26,49.66
+ViT-B/32,RemoteCLIP [22],87.05,30.74,11.13,46.26,56.05,67.88,44.55,49.09
+ViT-B/32,SkyCLIP-50 [24],70.90,33.30,19.24,62.69,72.18,66.67,46.20,53.02
+ViT-L/14,CLIP [1],69.25,41.89,26.19,57.88,71.39,66.70,43.02,53.76
+ViT-L/14,RemoteCLIP [22],70.85,27.81,16.77,47.20,61.91,74.31,50.79,49.95
+ViT-L/14,SkyCLIP-50 [24],71.70,51.33,27.12,67.45,80.88,70.94,50.09,59.93

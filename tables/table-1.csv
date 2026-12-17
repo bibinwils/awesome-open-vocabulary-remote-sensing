@@ -1,0 +1,42 @@
+"# Table 1. Taxonomy of open-vocabulary and open-world remote sensing methods. Abbreviations as in the text, plus ZSD = zero-shot detection, OVD = open-vocabulary detection, Cls = classification, MLLM = multimodal large language model, RL = reinforcement learning and CoT = chain of thought."
+Method,Task,Prior use (Axis B),Main challenge addressed (Axis C),Key components,"Venue, year"
+RemoteCLIP [22],"Cls, retrieval",Trained,Domain gap,CLIP re-trained on annotation-derived captions,IEEE TGRS 2024
+GeoRSCLIP [23],"Cls, retrieval",Trained,Domain gap,CLIP on RS5M (about 5M images),IEEE TGRS 2024
+SkyCLIP [24],Cls,Trained,Vocabulary breadth,"2.6M pairs, 29K OSM tags",AAAI 2024
+GRAFT [25],"Cls, Seg",Trained,No text labels,Ground-satellite image alignment,ICLR 2024
+FarSLIP [26],"Cls, Seg, retrieval",Trained,Fine-grained regions,"Region-category alignment, MGRS-200k",arXiv 2025
+SkySense-O [28],"Seg, Cls",Trained,Open-world vocabulary,"Vision-centric VLM, Sky-SA",CVPR 2025
+SARCLIP [72],"Cls, retrieval (SAR)",Trained,Sensor gap,SARVLM-1M corpus,arXiv 2025
+DescReg [38],Det (ZSD),Trained,Vocabulary ambiguity,Visual-description regularisation,AAAI 2024
+CastDet [36],Det,Distilled,"Novel classes, unlabelled data","RemoteCLIP teacher, pseudo-label queue",ECCV 2024
+Multi-teacher CastDet [37],"Det, oriented",Distilled,Orientation,"Multiple expert teachers, orientation adaptation",IJCV 2026
+SOAR [45],Det,Distilled (semi-supervised),Noisy pseudo-labels,"Background-aware foreground priors, prior denoising",AAAI 2026
+VK-Det [46],Det,Trained,Vocabulary ambiguity,"Visual-knowledge prototypes, no extra supervision",AAAI 2026
+LAE-DINO [39],Det,Trained,Vocabulary scale,Grounding DINO on LAE-1M (about 1M objects),AAAI 2025
+RT-OVAD [40],Det,Trained,Efficiency,"Real-time DETR, 54M parameters",arXiv 2024
+OpenRSD [41],Det,Trained,"Prompt flexibility, speed","Text and image prompts, 20.8 FPS",ICCV 2025
+OTA-Det [42],"Det, VG",Trained,Expressions plus categories,"Joint OVD and RSVG objective, RT-DETR",ICML 2026
+RS-MPOD [43],Det,Trained,Vocabulary ambiguity,Visual exemplar and text prompt fusion,arXiv 2026
+Hi-OPD [179],Det,Trained,Vocabulary hierarchy,"Hierarchy-safe negatives, parent and grandparent supervision",arXiv 2026
+SegEarth-OV [48],Seg,TF,"Small objects, resolution","CLIP attention fix, feature upsampler",CVPR 2025
+SegEarth-OV3 [49],"Seg, CD",TF,Absent classes,"SAM 3 head fusion, presence filtering",arXiv 2025
+GFMR [53],Seg,TF,Rotation,Geometric-transformation feature restoration,arXiv 2026
+DinoSplat-OV [180],Seg,TF,Resolution,"Frozen DINOv3 with DINO.txt, splatting-style upsampler",arXiv 2026
+GSNet [50],Seg,Trained,Domain gap,"Generalist and specialist fusion, LandDiscover50K",AAAI 2025
+AerOSeg [51],Seg,Trained,Rotation,"Rotated correlation, SAM-guided refinement",CVPR-W 2025
+Pi-Seg [54],Seg,Trained,Multi-domain generalisation,"Perturbation regularisation, GlobalRSOV95K",arXiv 2026
+RSKT-Seg [175],Seg,Trained,Efficiency,"Efficient cost aggregation, OVRSISBench",AAAI 2026
+SCORE [52],InstSeg,Trained,Scene context,Regional and global context adaptation,ICCV 2025
+MM-OVSeg [55],Seg,Trained,"Clouds, sensor gap",Optical-SAR dual-encoder fusion,CVPR 2026
+RSVG (MGVLF) [58],VG,Trained,Small objects,"Multi-granularity fusion, DIOR-RSVG",IEEE TGRS 2023
+RMSIN [60],RIS,Trained,"Rotation, scale","Rotated multi-scale interaction, RRSIS-D",CVPR 2024
+GeoGround [61],"VG, RIS",Reasoning (MLLM),Task unification,Boxes and masks as text,arXiv 2024
+GeoPixel [62],Pixel grounding,Reasoning (MLLM),High resolution,"Up to 4K input, GeoPixelD",ICML 2025
+RSGround-R1 [63],VG,Reasoning (RL),Spatial relations,"CoT fine-tuning, positional reward",arXiv 2026
+DynamicEarth [65],CD,TF,New task,M-C-I and I-M-C compositions,AAAI 2026
+OmniOVCD [66],CD,TF,Pipeline complexity,"SAM 3 only, instance decoupling",arXiv 2026
+OpenDPR [67],CD,TF (and weakly supervised),Fine-grained recognition,Diffusion-built visual prototypes,CVPR 2026
+AdaptOVCD [68],CD,TF,Radiometric differences,"Adaptive alignment, thresholds, filtering",arXiv 2026
+ReA-OVCD [105],CD,TF,Error propagation,Semantic-spatial reliability assessment,arXiv 2026
+HSGDet [75],OW Det,Trained,Naming unknowns,"Hierarchical semantic graph, region-to-text",CVPR 2026
+HyRS-OWOD [76],OW Det,Trained,"Hierarchy, forgetting",Hyperbolic uncertainty and metric learning,arXiv 2026

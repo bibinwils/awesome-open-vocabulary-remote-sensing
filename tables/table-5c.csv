@@ -1,0 +1,6 @@
+"# (c) Large-vocabulary, in-distribution transfer after training on LAE-1M (DIOR AP50; DOTA-v2.0 and LAE-80C mAP), from [39, 40]. Not novel-class results: LAE-1M contains DIOR and DOTA training data."
+Method,DIOR,DOTA-v2.0,LAE-80C
+GLIP with LAE-1M,82.8,43.0,16.5
+Grounding DINO with LAE-1M,83.6,46.0,17.7
+LAE-DINO [39],85.5,46.8,20.2
+RT-OVAD [40],87.7,53.8,23.7

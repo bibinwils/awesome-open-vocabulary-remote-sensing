@@ -1,0 +1,42 @@
+{
+ "survey": "Open-vocabulary remote sensing",
+ "since": "2021-01-01",
+ "note": "Title and abstract search. arXiv syntax: abs: field, ANDNOT/OR operators; OpenAlex: full-text search string.",
+ "queries": [
+  {
+   "id": "Q1 open-vocabulary RS",
+   "arxiv": "abs:\"open-vocabulary\" AND (abs:\"remote sensing\" OR abs:aerial OR abs:satellite OR abs:UAV OR abs:\"Earth observation\")",
+   "openalex": "\"open-vocabulary\" \"remote sensing\""
+  },
+  {
+   "id": "Q2 open-world RS",
+   "arxiv": "(abs:\"open-world\" OR abs:\"open-set\") AND (abs:\"remote sensing\" OR abs:aerial) AND abs:detection",
+   "openalex": "\"open-world\" \"remote sensing\" detection"
+  },
+  {
+   "id": "Q3 zero-shot aerial detection or segmentation",
+   "arxiv": "abs:\"zero-shot\" AND (abs:\"remote sensing\" OR abs:aerial) AND (abs:detection OR abs:segmentation)",
+   "openalex": "\"zero-shot\" \"remote sensing\" detection segmentation"
+  },
+  {
+   "id": "Q4 training-free RS segmentation",
+   "arxiv": "abs:\"training-free\" AND abs:\"remote sensing\" AND abs:segmentation",
+   "openalex": "\"training-free\" \"remote sensing\" segmentation"
+  },
+  {
+   "id": "Q5 RS visual grounding",
+   "arxiv": "(abs:\"visual grounding\" OR abs:\"referring\") AND abs:\"remote sensing\"",
+   "openalex": "\"visual grounding\" \"remote sensing\""
+  },
+  {
+   "id": "Q6 open-vocabulary change detection",
+   "arxiv": "abs:\"open-vocabulary\" AND abs:\"change detection\"",
+   "openalex": "\"open-vocabulary\" \"change detection\""
+  },
+  {
+   "id": "Q7 SAR vision-language",
+   "arxiv": "abs:SAR AND (abs:\"vision-language\" OR abs:CLIP OR abs:\"open-vocabulary\")",
+   "openalex": "SAR \"vision-language\" open-vocabulary"
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+# Table 9. SCOPE card (template).
+Field,Required content,Example entry
+S1 Class lists,"Base, novel, prompt names as files","DIOR 16/4, link in supplement"
+S2 Setting,"ZSD, GZSD, OVD, training-free, OW",GZSD with HM
+C1 Pretraining corpora,All corpora in backbone and detector,"CLIP, RemoteCLIP corpus, LAE-1M"
+C2 Test overlap,Unseen / unlabelled / labelled per test set,"DIOR: labelled in LAE-1M, use audited split"
+C3 Tuning data,Where thresholds were tuned,Held-out 10% of training split
+O1 Size strata,"AP or IoU for below 16, 16 to 32, above 32 px",Reported
+O2 Box type,"HBB, OBB or both",OBB
+P1 Templates,Exact prompt strings,"""a satellite image of a {}"""
+P2 Vocabulary,"Oracle and global results, ratio","0.074 / 0.005, ratio 15"
+E1 Cost,"Parameters, resolution, tiling, FPS, km²/s, GPU","54M, 800 px, 34 FPS, RTX 4090"

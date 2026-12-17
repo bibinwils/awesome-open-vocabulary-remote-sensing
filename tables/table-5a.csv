@@ -1,0 +1,8 @@
+"# Table 5. Open-vocabulary and zero-shot aerial detection, as reported, not re-run. AP50 unless noted. N = novel, B = base, HM = harmonic mean. (a) Novel-class generalisation on DIOR (16/4) and DOTA (11/4), compiled in [46]."
+Method,Extra unlabelled or novel-class data,DIOR N / B / HM,DOTA N / B / HM
+RRFS [47],No,2.8 / 41.9 / 5.2,2.2 / 47.1 / 4.2
+ContrastZSD [184],No,3.9 / 51.4 / 7.2,2.8 / 41.6 / 5.2
+ViLD [10] (re-run in [46]),No,7.1 / 63.5 / 12.8 (printed as 12.6 in [46]),3.4 / 63.8 / 6.5
+DescReg [38],Yes (descriptions),7.9 / 68.7 / 14.2,4.7 / 68.7 / 8.8
+CastDet [36] (re-run in [46]),Yes (unlabelled images),29.8 / 75.5 / 42.7,14.2 / 64.3 / 23.3
+VK-Det [46],No,30.1 / 64.4 / 41.0,23.3 / 62.0 / 33.9

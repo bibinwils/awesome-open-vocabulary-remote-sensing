@@ -1,0 +1,14 @@
+# Table 4. Base/novel and task split conventions in use.
+Protocol,Base / novel or task split,Metrics,Introduced or popularised by
+DIOR ZSD/OVD,16 base / 4 novel,"ZSD mAP; GZSD base, novel, harmonic mean (AP50)","RRFS-style setting [47], used by [38, 46]"
+DOTA ZSD/OVD,"11 base / 4 novel (tennis court, helicopter, soccer ball field, swimming pool)",As above,"[38], used by [46]"
+xView ZSD,"48 base / 12 novel, sampled from semantic clusters",As above,"[38], used by [40]"
+DOTA-v1.5 revised,"4 novel classes (basketball court, helicopter, ground track field, swimming pool) re-chosen to avoid pretraining leakage","ZSD and GZSD AP50, recall",[40]
+VisDroneZSD,VisDrone 2023 challenge GZSD split,"mAP, base, novel, HM",[36]
+LAE-80C,80 classes from four validation sets,mAP; often evaluated after LAE-1M training,[39]
+SegEarth-OV suite,All classes unseen (training-free),"mIoU (multi-class), IoU (single-class)",[48]
+Pi-Seg multi-domain,"Train on GlobalRSOV95K, test on 10 image-disjoint sets","mIoU, mACC",[54]
+OVCD,"Building (LEVIR-CD, WHU-CD, S2Looking), multi-class (SECOND), DSIFN",F1 and IoU per class; class-averaged on SECOND,[65]
+RSVG / RRSIS,Single referent per expression,"Pr@0.5 to 0.9, mIoU, cumIoU / oIoU","[58, 60]"
+RS-OWOD,"DIOR 16+4, 10+10, 4+16; DOTA-v1.5 8+8; NWPU 8+2","U-Recall, known mAP, WI, A-OSE","[76], following [74]"
+RS-IOD,"DIOR-IOD, DOTA-IOD task sequences; DIOR 15+5, 19+1","mAP old, new, all","[76, 78]"

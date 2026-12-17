@@ -1,0 +1,41 @@
+"# Table 3. Datasets used for open-vocabulary and open-world remote sensing evaluation. Sizes as published; ""about"" marks rounded figures. Year is that of the cited version."
+Dataset,Task,Year,Size and classes,Typical open-vocabulary use
+AID [88],Scene cls,2017,"10,000 images, 30 classes",Zero-shot classification
+NWPU-RESISC45 [87],Scene cls,2017,"31,500 images, 45 classes",Zero-shot classification
+EuroSAT [89],Scene cls (Sentinel-2),2019,"27,000 images, 10 classes",Zero-shot classification
+"PatternNet [198], RSI-CB256 [199], Million-AID [200], fMoW [201]",Scene cls,2017 to 2021,"38, 35, 51 and 62 classes",Zero-shot classification suite [24]
+RSICD [90],"Retrieval, captioning",2018,"10,921 images, 5 captions each",Text-image retrieval
+RSITMD [91],Retrieval,2022,"4,743 images",Text-image retrieval
+DIOR [79] / DIOR-R,Detection (horizontal and oriented boxes),2020,"23,463 images, 192,472 instances, 20 classes",Base/novel splits; ZSD; OWOD
+"DOTA-v1.0 / v1.5 / v2.0 [80, 81]",Detection (OBB),"2018, 2022","v1.0: 2,806 images, 15 classes; v2.0: 11,268 images, 18 classes",Base/novel splits; large-vocabulary tests
+xView [82],Detection,2018,"About 1M objects, 60 classes, 0.3 m",Small-object ZSD (48/12)
+FAIR1M [83],Fine-grained detection (OBB),2022,"More than 15,000 images, 37 sub-classes",Fine-grained and hierarchical vocabulary
+NWPU VHR-10 [191],Detection,2014,"800 images, 10 classes","OVD, OWOD (8+2)"
+HRSC2016 [192],Ship detection (OBB),2016,"1,061 images",Oriented OVD
+VisDrone [92] / VisDroneZSD,UAV detection,"2021, 2023",10 classes,Novel/base GZSD [36]
+LAE-1M / LAE-80C [39],OVD training / test,2025,"About 1M objects, about 1,600 terms / 3,592 images, 80 classes",Large-vocabulary training and test
+ORSD+ [41],OVD training,2025,"474,058 images, 200 classes",Multi-dataset prompt training
+iSAID [84],Instance seg,2019,"2,806 images, 655,451 instances, 15 classes",OV semantic and instance seg
+LoveDA [85],Semantic seg,2021,"5,987 images, 7 classes",Training-free and cross-domain seg
+OpenEarthMap [86],Semantic seg,2023,"5,000 images, 8 classes, 44 countries",Training-free and cross-domain seg
+"Potsdam, Vaihingen [194]",Semantic seg,2014,6 classes,Training-free seg
+"UAVid [97], UDD5 [195], VDD [196]",UAV semantic seg,2020 to 2023,"8, 5 and 7 classes",Training-free seg
+SegEarth-OV suite [48],Seg (17 test sets),2025,"8 multi-class, 4 building, 4 road, 1 flood",Default training-free suite
+LandDiscover50K [50],OV seg training,2025,"51,846 images, 40 classes",Trained OV seg
+GlobalRSOV95K [54],OV seg training,2026,"About 95,000 images, 35 classes, 5 domains",Unified multi-domain protocol
+Sky-SA [28],Region-text pairs with masks,2025,"183,375 pairs, 1,763 labels",Open-world seg training
+DIOR-RSVG [58],Visual grounding,2023,"17,402 images, 38,320 expressions",RSVG
+RRSIS-D [60],Referring seg,2024,"17,402 image-caption-mask triplets",RRSIS; zero-shot grounding
+VRSBench [64],"Grounding, VQA, captioning",2024,"29,614 images",MLLM grounding
+OptSAR-RSVG [107],Cross-sensor grounding,2026,"46,825 images, 90,148 triplets, 16 classes",Optical and SAR grounding
+LEVIR-CD [93],Building change,2020,"637 pairs, 1024 × 1024, 0.5 m",OVCD (building)
+WHU-CD [94],Building change,2019,"One pair, 32,507 × 15,354 pixels, 0.2 m",OVCD (building)
+S2Looking [96],"Building change, off-nadir",2021,"5,000 pairs",OVCD (hard)
+SECOND [95],Semantic change,2022,"4,662 pairs, 6 land-cover classes",OVCD (multi-class)
+SARLANG-1M [71],"SAR captioning, VQA",2026,More than 1M image-text pairs,SAR-language pretraining
+SARVLM-1M [72],SAR image-text,2025,"About 280,000 training images, 1.39M captions",SARCLIP pretraining
+SSDD [193],SAR ship detection,2017,"About 1,160 images",Zero-shot SAR ship segmentation [110]
+"DIOR-IOD, DOTA-IOD [78]",Incremental detection,2026,Task splits of DIOR and DOTA,Incremental OD
+TerraMesh-Masks [181],"OV seg (Sentinel-1, Sentinel-2, DEM)",2026,"About 16M masks, more than 44,000 labels; 523-sample evaluation set over more than 200 classes",Multisensor OV segmentation
+SciOVS [182],OV seg benchmark,2026,"24 datasets, 30 tasks, 6 scientific domains, 7,072 queries",Zero-shot and few-shot evaluation of 30 models
+"FCEarth, FCPrague [183]",Change localisation in image sequences,2026,"1,529 satellite and 1,178 aerial sequences",Text-queried change in space and time

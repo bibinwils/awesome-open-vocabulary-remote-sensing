@@ -1,0 +1,9 @@
+"# (b) VisDroneZSD GZSD (mAP), from [36]."
+Method,All,Base,Novel,HM
+GLIP [6],33.8,41.0,5.4,9.5
+Grounding DINO [5],33.0,40.5,3.3,6.1
+YOLO-World [9],32.9,39.1,8.5,13.9
+OV-DETR [12],25.6,25.6,25.5,25.6
+BARON [185],27.4,29.4,19.5,23.5
+CastDet [36] (without novel-class text),38.5,36.5,46.5,40.9
+CastDet [36] (with novel-class text),40.5,39.0,46.3,42.3

@@ -1,0 +1,10 @@
+# Table C. Open research questions for open-vocabulary remote sensing.
+ID,Research question,Measurable target,Section
+RQ1,Can recognition keep its accuracy as the vocabulary grows from the classes present in a tile to several hundred?,Ratio of global- to oracle-vocabulary F1 or AP close to 1 on LAE-80C and larger vocabularies,13.1
+RQ2,"Can objects under 16 pixels be named from text, through context, super-resolution or tiling?","Size-stratified AP and IoU (below 16, 16 to 32, above 32 pixels) on xView and iSAID",13.2
+RQ3,How far can optical-to-SAR and optical-to-multispectral alignment carry concepts with no optical counterpart?,Novel-class results on a multi-class SAR detection split and on SAR-specific concepts,13.3
+RQ4,Do reported gains survive a leakage-audited split and thresholds tuned away from the test data?,Gap between standard and audited-split results for the same model,13.4
+RQ5,Which evaluation choices explain the spread of reported baselines?,"Variance of one method's score across class lists, resolutions and strides, with released class-name files",13.5
+RQ6,"Can grounding models handle zero, one or many referents and human-written expressions?","Generalised grounding scores, and Pr@0.9 on referents under 32 pixels",13.6
+RQ7,What accuracy is kept within the memory and power budget of onboard processing?,"Accuracy per bit-width, per watt and per square kilometre per second","13.7, 14.4"
+RQ8,Can open-vocabulary counts of dense objects be made unbiased?,Counting error by object size and density on a dedicated benchmark,13.8

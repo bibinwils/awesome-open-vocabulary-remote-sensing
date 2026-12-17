@@ -1,0 +1,8 @@
+"# (d) Zero-shot transfer of general detectors to LAE-80C without fine-tuning (F1), from [44]. The last row is prompted only with the classes present in each image, one class per prompt (oracle vocabulary); the Grounding DINO row above it uses all 80 classes in one prompt."
+Detector,Precision,Recall,F1
+OWLv2 [8],0.313,0.247,0.276
+LLMDet [187],0.441,0.073,0.125
+YOLOE [188],0.367,0.020,0.039
+YOLO-World [9],0.421,0.015,0.028
+Grounding DINO [5] (all 80 classes),0.111,0.003,0.005
+"Grounding DINO [5] (oracle vocabulary, one class per prompt)",0.604,0.039,0.074
