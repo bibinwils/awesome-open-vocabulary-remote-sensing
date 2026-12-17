@@ -297,3 +297,7 @@ Corrections, missing papers and new results are welcome as issues or pull reques
 ### 2012
 
 - [194] F. Rottensteiner, G. Sohn, J. Jung, M. Gerke, C. Baillard, S. Benitez, U. Breitkopf, "The ISPRS benchmark on urban object classification and 3D building reconstruction" (Potsdam and Vaihingen), ISPRS Annals Photogramm. Remote Sens. Spatial Inf. Sci., vol. I-3, pp. 293–298, 2012. DOI: 10.5194/isprsannals-I-3-293-2012. [DOI](https://doi.org/10.5194/isprsannals-I-3-293-2012)
+
+## License
+
+Released under the MIT License. See [LICENSE](LICENSE).
