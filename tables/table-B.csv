@@ -1,16 +1,16 @@
 "# Table B. The state of open-vocabulary remote sensing at a glance: the best result reported for each task and regime compiled in this survey, with a reference point from the same source. As reported, not re-run; rows are not comparable with one another."
 Task and regime,Benchmark (metric),Best reported,Reference point,Source
 "Scene classification, RS-pretrained encoder","Seven-dataset zero-shot suite, ViT-L/14 (mean top-1, %)","59.93, SkyCLIP-50","53.76, CLIP",Table 2 [24]
-"Detection, strict zero-shot",DIOR 16/4 (novel AP50),"7.9, DescReg","2.8, RRFS",Table 5a
+"Detection, generalised zero-shot, no unlabelled images",DIOR 16/4 (novel AP50),"7.9, DescReg","2.8, RRFS",Table 5a
 "Detection, distillation or prototypes",DIOR 16/4 (novel AP50),"30.1, VK-Det","29.8, CastDet (re-run)",Table 5a
 "Detection, leakage-audited split",Revised DOTA-v1.5 (ZSD AP50),"9.6, RT-OVAD",None reported,[40]
 "Detection, vocabulary in training corpus",DIOR after LAE-1M training (AP50),"87.7, RT-OVAD","83.6, Grounding DINO with LAE-1M",Table 5c
 "Detection, off the shelf","LAE-80C, 80 classes (F1)","0.276, OWLv2","0.028, YOLO-World",Table 5d
-"Segmentation, training-free",Eight-dataset suite (mean mIoU),"55.6, GFMR (preprint); 53.4, SegEarth-OV3","39.2, SegEarth-OV",Table 6
+"Segmentation, training-free",Eight-dataset suite (mean mIoU),"55.6, GFMR (preprint, test-time adaptation); 53.4, SegEarth-OV3","39.2, SegEarth-OV",Table 6
 "Segmentation, trained, multi-domain","Pi-Seg protocol, ten datasets (mean mIoU)","39.48, Pi-Seg","25.69, SegEarth-OV",[54]
 "Grounding, reasoning-based",DIOR-RSVG (Acc@0.5),"71.81, RSGround-R1","66.65, same model with GRPO",[63]
 "Grounding, training-free",RRSIS-D (mean IoU),"34.49, RSVG-ZeroOV","30.90, multimodal LLM alone",[106]
 "Change detection, building",LEVIR-CD (F1 / IoU),"85.3 / 74.3, SegEarth-OV3-CD","32.68 / 19.53, AnyChange",Table 7
-"Change detection, multi-class",SECOND (class-averaged IoU),"32.02, ReA-OVCD","13.72, DynamicEarth I-M-C",Table 7
+"Change detection, multi-class",SECOND (class-averaged IoU),"32.02, ReA-OVCD","23.48, DynamicEarth M-C-I",Table 7
 "SAR segmentation, distilled encoder",Eight SAR datasets (mean mIoU),"34.0, AlignEarth encoder","10.6, CLIP encoder",[109]
-Open-world detection,DIOR 16+4 (unknown recall),"52.93, HyRS-OWOD","14.18, ORE",[76]
+Open-world detection,DIOR 16+4 (unknown recall),"52.93, HyRS-OWOD","42.93, strongest prior remote sensing method",[76]

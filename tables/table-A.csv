@@ -11,4 +11,4 @@ Zhou et al. [35],"Drones, 2025",Open-vocabulary detection in UAV imagery,UAV det
 "Li, Zhang, Timmerman [112]","GIScience and Remote Sensing, 2026",Vision-language models for segmentation,"Segmentation only, with an evaluation"
 Li et al. [170],"J. Image and Graphics, 2026",Open-vocabulary perception in remote sensing,"All five tasks plus vision-language pretraining, per its abstract; open-world and SAR not mentioned"
 RS-OV paper list [171],"GitHub, 2026",Open-vocabulary learning in remote sensing,"Detection; semantic, instance and panoptic segmentation; change detection; grounding; open-world as single entries"
-This survey,2026,Open-vocabulary and open-world remote sensing,"Five tasks under one formulation, open-world and incremental detection, SAR and multispectral, results re-tabulated under shared protocols, benchmark audit and SCOPE"
+This survey,2026,Open-vocabulary and open-world remote sensing,"Five tasks under one formulation, open-world and incremental detection, SAR and multispectral, results re-tabulated by evaluation protocol, benchmark audit and SCOPE"

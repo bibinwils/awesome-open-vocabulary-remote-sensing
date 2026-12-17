@@ -20,7 +20,7 @@ RS-MPOD [43],Det,Trained,Vocabulary ambiguity,Visual exemplar and text prompt fu
 Hi-OPD [179],Det,Trained,Vocabulary hierarchy,"Hierarchy-safe negatives, parent and grandparent supervision",arXiv 2026
 SegEarth-OV [48],Seg,TF,"Small objects, resolution","CLIP attention fix, feature upsampler",CVPR 2025
 SegEarth-OV3 [49],"Seg, CD",TF,Absent classes,"SAM 3 head fusion, presence filtering",arXiv 2025
-GFMR [53],Seg,TF,Rotation,Geometric-transformation feature restoration,arXiv 2026
+GFMR [53],Seg,TF (test-time adaptation),Rotation,Geometric-transformation feature restoration,arXiv 2026
 DinoSplat-OV [180],Seg,TF,Resolution,"Frozen DINOv3 with DINO.txt, splatting-style upsampler",arXiv 2026
 GSNet [50],Seg,Trained,Domain gap,"Generalist and specialist fusion, LandDiscover50K",AAAI 2025
 AerOSeg [51],Seg,Trained,Rotation,"Rotated correlation, SAM-guided refinement",CVPR-W 2025

@@ -18,7 +18,7 @@ ORSD+ [41],OVD training,2025,"474,058 images, 200 classes",Multi-dataset prompt 
 iSAID [84],Instance seg,2019,"2,806 images, 655,451 instances, 15 classes",OV semantic and instance seg
 LoveDA [85],Semantic seg,2021,"5,987 images, 7 classes",Training-free and cross-domain seg
 OpenEarthMap [86],Semantic seg,2023,"5,000 images, 8 classes, 44 countries",Training-free and cross-domain seg
-"Potsdam, Vaihingen [194]",Semantic seg,2014,6 classes,Training-free seg
+"Potsdam, Vaihingen [194]",Semantic seg,2012,6 classes,Training-free seg
 "UAVid [97], UDD5 [195], VDD [196]",UAV semantic seg,2020 to 2023,"8, 5 and 7 classes",Training-free seg
 SegEarth-OV suite [48],Seg (17 test sets),2025,"8 multi-class, 4 building, 4 road, 1 flood",Default training-free suite
 LandDiscover50K [50],OV seg training,2025,"51,846 images, 40 classes",Trained OV seg
